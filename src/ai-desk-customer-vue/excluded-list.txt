@@ -1,0 +1,4 @@
+.\node_modules\@tencentcloud\ai-desk-customer-vue\node_modules
+.\node_modules\@tencentcloud\ai-desk-customer-vue\excluded-list.txt
+
+

@@ -1,0 +1,145 @@
+import TUIChatEngine, {
+  TUIChatService,
+  TUIStore,
+  StoreName,
+  IConversationModel,
+  SendMessageParams,
+} from '@tencentcloud/chat-uikit-engine';
+import { isEnabledMessageReadReceiptGlobal } from '../../../utils/utils';
+import { ITipTapEditorContent } from '../../../interface';
+import { enableSampleTaskStatus } from '../../../utils/enableSampleTaskStatus';
+
+export const sendMessageErrorCodeMap: Map<number, string> = new Map([
+  [3123, '文本包含本地审核拦截词'],
+  [4004, '图片消息失败,无效的图片格式'],
+  [4005, '文件消息失败,禁止发送违规封禁的文件'],
+  [7004, '文件不存在,请检查文件路径是否正确'],
+  [7005, '文件大小超出了限制,如果上传文件,最大限制是100MB'],
+  [8001, '消息长度超出限制,消息长度不要超过12K'],
+  [80001, '消息或者资料中文本存在敏感内容,发送失败'],
+  [80004, '消息中图片存在敏感内容,发送失败'],
+]);
+
+export const createOfflinePushInfo = (conversation: IConversationModel) => {
+  const androidInfo = {
+    sound: 'private_ring.mp3',
+    XiaoMiChannelID: 'high_custom_1',
+    OPPOChannelID: 'tuikit',
+  };
+  const apnsInfo = {
+    sound: '01.caf',
+    image: 'https://web.sdk.qcloud.com/im/demo/latest/faviconnew.png',
+  };
+  const userInfo = TUIStore.getData(StoreName.USER, 'userProfile');
+  const entity = {
+    sender: conversation.type === TUIChatEngine.TYPES.CONV_GROUP ? conversation.groupProfile?.groupID : userInfo.userID,
+    nickName: userInfo.nick,
+    chatType: conversation.type === TUIChatEngine.TYPES.CONV_GROUP ? 2 : 1,
+    version: 1,
+    action: 1,
+  };
+  return {
+    extension: JSON.stringify({ entity }),
+    androidInfo,
+    apnsInfo,
+  };
+};
+
+/**
+ * This function only processes five message types: Text/TextAt/Image/Video/File
+ * @param messageList
+ * @param currentConversation
+ */
+export const sendMessages = async (
+  messageList: ITipTapEditorContent[],
+  currentConversation: IConversationModel,
+  quoteMessageCloudCustomData?: string,
+) => {
+  // In case of messageJumping, the sent message is automatically cleared and returns to the bottom
+  if (TUIStore.getData(StoreName.CHAT, 'messageSource')) {
+    TUIStore.update(StoreName.CHAT, 'messageSource', undefined);
+  }
+  messageList?.forEach(async (content: ITipTapEditorContent) => {
+    try {
+      const options: SendMessageParams = {
+        to: currentConversation?.groupProfile?.groupID || currentConversation?.userProfile?.userID,
+        conversationType: currentConversation?.type as any,
+        payload: {},
+        needReadReceipt: isEnabledMessageReadReceiptGlobal(),
+      };
+      // handle message typing
+      let textMessageContent;
+      const sendMessageOptions = {
+        offlinePushInfo: {},
+      };
+      // handle quote message
+      if (quoteMessageCloudCustomData) {
+        options.cloudCustomData = quoteMessageCloudCustomData;
+      }
+      switch (content?.type) {
+        case 'text':
+          textMessageContent = JSON.parse(JSON.stringify(content.payload?.text));
+          // Do not send empty messages
+          if (!textMessageContent) {
+            break;
+          }
+          options.payload = {
+            text: textMessageContent,
+          };
+          if (content.payload?.atUserList) {
+            options.payload.atUserList = content.payload.atUserList;
+            await TUIChatService.sendTextAtMessage(options, sendMessageOptions);
+          } else {
+            await TUIChatService.sendTextMessage(options, sendMessageOptions);
+          }
+          break;
+        case 'image':
+          options.payload = {
+            file: content.payload?.file,
+          };
+          await TUIChatService.sendImageMessage(options, sendMessageOptions);
+          break;
+        case 'video':
+          options.payload = {
+            file: content.payload?.file,
+          };
+          await TUIChatService.sendVideoMessage(options, sendMessageOptions);
+          break;
+        case 'file':
+          options.payload = {
+            file: content.payload?.file,
+          };
+          await TUIChatService.sendFileMessage(options, sendMessageOptions);
+          break;
+        default:
+          break;
+      }
+      enableSampleTaskStatus('sendMessage');
+    } catch (error: any) {
+      console.error(error);
+      // If the message fails to be sent and the message is a reference message, clear the reference message information
+      if (TUIStore.getData(StoreName.CHAT, 'quoteMessage')) {
+        TUIStore.update(StoreName.CHAT, 'quoteMessage', {});
+      }
+    }
+  });
+};
+
+export const handleMessageWithTyping = (cloudCustomData: any) => {
+  if (!cloudCustomData) {
+    cloudCustomData = {};
+  }
+  cloudCustomData.messageFeature = {
+    needTyping: 1,
+    version: 1,
+  };
+  return cloudCustomData;
+};
+
+export const sendTyping = (inputContentEmpty: boolean, inputBlur: boolean) => {
+  if (!inputContentEmpty && !inputBlur) {
+    TUIChatService.enterTypingState();
+  } else {
+    TUIChatService.leaveTypingState();
+  }
+};

@@ -1,0 +1,351 @@
+body,
+dl,
+dd,
+ul,
+ol,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+pre,
+form,
+input,
+textarea,
+p,
+hr,
+thead,
+tbody,
+tfoot,
+th,
+td {
+  margin: 0;
+  padding: 0;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+html {
+  -ms-text-size-adjust: none;
+  -webkit-text-size-adjust: none;
+  text-size-adjust: none;
+}
+
+body {
+  font-family: PingFangSC-Regular, PingFang SC;
+}
+
+body,
+button,
+input,
+select,
+button,
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+main,
+nav,
+section,
+summary {
+  display: block;
+}
+
+audio,
+canvas,
+video,
+progress {
+  display: inline-block;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.container {
+  min-height: 100vh;
+}
+
+.w100 {
+  width: 100%;
+}
+
+.flex-1 {
+  flex: 1;
+}
+
+.flex {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: flex;
+}
+
+.flex-x-start {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.flex-x-end {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: flex;
+  -webkit-box-pack: flex-end;
+  -ms-flex-pack: flex-end;
+  justify-content: flex-end;
+}
+
+.flex-row {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: flex;
+  -webkit-box-orient: horizontal;
+  flex-direction: row;
+}
+
+.flex-col {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: flex;
+  -webkit-box-orient: vertical;
+  flex-direction: column;
+}
+
+.flex-grow-0 {
+  min-width: 0;
+  -webkit-box-flex: 0;
+  -ms-flex-positive: 0;
+  flex-grow: 0;
+  -ms-flex-negative: 0;
+  flex-shrink: 0;
+}
+
+.flex-grow-1 {
+  min-width: 0;
+  -webkit-box-flex: 1;
+  -ms-flex-positive: 1;
+  flex-grow: 1;
+  -ms-flex-negative: 1;
+  flex-shrink: 1;
+}
+
+.flex-x-center {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: flex;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+}
+
+.flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.flex-x-around {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: flex;
+  -webkit-box-pack: space-around;
+  -ms-flex-pack: space-around;
+  justify-content: space-around;
+}
+
+.flex-x-between {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: flex;
+  -webkit-box-pack: space-between;
+  -ms-flex-pack: space-between;
+  justify-content: space-between;
+}
+
+.flex-x-end {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: flex;
+  -webkit-box-pack: flex-end;
+  -ms-flex-pack: flex-end;
+  justify-content: flex-end;
+}
+
+.flex-y-start {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: flex;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  -ms-grid-row-align: flex-start;
+  align-items: flex-start;
+}
+
+.flex-y-center {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  -ms-grid-row-align: center;
+  align-items: center;
+}
+
+.flex-y-end {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: flex;
+  -webkit-box-align: flex-end;
+  -ms-flex-align: flex-end;
+  -ms-grid-row-align: flex-end;
+  align-items: flex-end;
+}
+
+.flex-wrap {
+  flex-wrap: wrap;
+}
+
+.cursor {
+  cursor: pointer;
+}
+
+.fw {
+  font-weight: bold;
+}
+
+.text_over {
+  text-overflow: -o-ellipsis-lastline;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  line-clamp: 1;
+  -webkit-box-orient: vertical;
+  word-wrap: break-word;
+  white-space: normal;
+  word-break: break-all;
+}
+
+.back_top {
+  width: 0.85rem !important;
+  height: 0.32rem !important;
+  background: #14191e !important;
+  border-radius: 0.15rem !important;
+}
+
+.loading {
+  padding-top: 300px;
+}
+
+
+
+@font-face {
+  font-family: "DIN-Bold";
+  src: url("https://img.pandascore.live/font/DIN-Bold.otf");
+  font-weight: normal;
+  font-style: normal;
+}
+
+.shessFontShowWink::after {
+  content: "'";
+  color: #000;
+  animation: fade-data 1s infinite;
+}
+
+@keyframes fade-data {
+  0% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+.font_din {
+  font-family: "DIN-Bold";
+}
+
+.eee {
+  color: #999;
+}
+
+.mr8 {
+  margin-right: 8px;
+}
+
+.mb10 {
+  margin-bottom: 0.1rem;
+}
+
+.f10 {
+  font-size: 0.1rem;
+  /* transform: scale(0.8); */
+}
+
+.f12 {
+  font-size: 0.12rem;
+}
+
+.f14 {
+  font-size: 0.14rem;
+}
+
+.f16 {
+  font-size: 0.16rem;
+}
+
+.f18 {
+  font-size: 0.18rem;
+}
+
+.f20 {
+  font-size: 0.2rem;
+}
+
+.f22 {
+  font-size: 0.22rem;
+}
+
+.f24 {
+  font-size: 0.24rem;
+}
+
+.f28 {
+  font-size: 0.28rem;
+}
+
+.f32 {
+  font-size: 0.32rem;
+}
+
+.f34 {
+  font-size: 0.34rem;
+}
+
+.f36 {
+  font-size: 0.36rem;
+}
+
+.f40 {
+  font-size: 0.4rem;
+}
+
+.f48 {
+  font-size: 0.48rem;
+}

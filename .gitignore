@@ -1,0 +1,15 @@
+node_modules
+*.log*
+.nuxt
+.nitro
+.cache
+.output
+dist
+.DS_Store
+package-lock.json
+yarn.lock
+.vscode/
+composables/useAuth.ts
+composables/useDebounce.ts
+doc
+.kiro/steering/

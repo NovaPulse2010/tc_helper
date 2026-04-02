@@ -1,0 +1,49 @@
+{
+  "name": "@tencentcloud/ai-desk-customer-vue",
+  "version": "1.6.4",
+  "description": "Vue2/Vue3 UIKit for AI Desk",
+  "main": "index",
+  "keywords": [
+    "ai customer service",
+    "ai agent",
+    "chatbot",
+    "vue",
+    "tencentcloud",
+    "deepseek"
+  ],
+  "scripts": {
+    "sync": "node ./script/fileCopy.js",
+    "version": "node ./script/syncVersion.js",
+    "publish:vue": "cd ../tui-customer-service-plugin-vue && ls && npm publish --access public",
+    "publish:uniapp": "cd ../tui-customer-service-plugin-uniapp && ls && npm publish --access public"
+  },
+  "dependencies": {
+    "@tencentcloud/chat-uikit-engine": "latest",
+    "@tencentcloud/tui-core": "latest",
+    "@tencentcloud/tui-emoji-plugin": "latest",
+    "@tencentcloud/universal-api": "latest",
+    "@tiptap/core": "2.0.0-beta.220",
+    "@tiptap/extension-document": "2.0.0-beta.220",
+    "@tiptap/extension-image": "2.0.0-beta.220",
+    "@tiptap/extension-mention": "2.0.0-beta.220",
+    "@tiptap/extension-paragraph": "2.0.0-beta.220",
+    "@tiptap/extension-placeholder": "2.0.0-beta.220",
+    "@tiptap/extension-text": "2.0.0-beta.220",
+    "@tiptap/pm": "2.0.0-beta.220",
+    "@tiptap/suggestion": "2.0.0-beta.220",
+    "@types/lodash": "^4.14.202",
+    "countries-and-timezones": "^3.8.0",
+    "dayjs": "^1.11.10",
+    "js-audio-recorder": "^1.0.7",
+    "lodash": "^4.17.21",
+    "marked": "^6.0.0",
+    "mp-html": "^2.5.0",
+    "vue-clipboard3": "2.0.0"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "author": "",
+  "license": "ISC"
+}

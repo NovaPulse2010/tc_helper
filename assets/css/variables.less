@@ -1,0 +1,307 @@
+// ==================== Less 变量定义 ====================
+// 主题色
+@primary-color: #397cff;
+@primary-blue: #0059FF;
+@primary-blue-light: #3a7dff;
+@primary-blue-gradient: linear-gradient(235deg, #2970FF 0%, #00ADFF 100%);
+@secondary-color: #83abfa;
+@success-green: #4CAF50;
+@warning-orange: #FFA82E;
+@error-red: #EB3034;
+@primary-purple: #9370DB;
+
+
+// 状态颜色
+@status-published: #45C71E; // 已发布 - 绿色
+@status-auditing: #FFA82E; // 审核中 - 橙色
+@status-rejected: #EB3034; // 未通过 - 红色
+@status-offline: #8f8f8f; // 已下架 - 灰色
+
+// 文字颜色
+@text-white: #fff;
+@text-primary: #212121;
+@text-secondary: #A5AAB9;
+@text-tertiary: #878FA9;
+@text-date: #a5a5a5;
+@text-placeholder: #999999;
+@input-text-color: #55649B;
+@dialog-text-color: #212121;
+@dialog-go-modify-text-color: #0059FF;
+@label-color: #55649B;
+@match-name-color: #55649B;
+
+// 背景色
+@bg-white: #fff;
+@bg-gray-light: #F3F5FB;
+@bg-blue-light: #e8f3ff;
+@bg-green-light: #e8fff5;
+@bg-red-light: #fff5f5;
+@bg-input: #F3F5FB;
+@action-btn-bg: #F7FAFF;
+@reject-reason-bg: #FFF5F5;
+@bg-tab-default: #FAFAFA;
+@bg-tab-active: #0059FF;
+
+// 边框颜色
+@border-light: #f0f0f0;
+@border-red: #EB3034;
+
+// 间距
+@spacing-xs: 0.04rem;
+@spacing-sm: 0.06rem;
+@spacing-md: 0.08rem;
+@spacing-lg: 0.12rem;
+@spacing-xl: 0.16rem;
+@spacing-xxl: 0.24rem;
+@spacing-5xl: 0.5rem;
+// 字体大小
+@font-xs: 0.10rem;
+@font-sm: 0.11rem;
+@font-md: 0.12rem;
+@font-base: 0.13rem;
+@font-lg: 0.14rem;
+@font-xl: 0.16rem;
+@font-2xl: 0.18rem;
+@font-3xl: 0.20rem;
+@font-4xl: 0.22rem;
+@font-5xl: 0.24rem;
+
+// 圆角
+@tab-border-radius: 0.1rem;
+@radius-xs: 0.02rem;
+@radius-sm: 0.06rem;
+@radius-md: 0.08rem;
+@radius-lg: 0.12rem;
+@radius-xl: 0.14rem;
+@radius-2xl: 0.16rem;
+
+// 阴影
+@shadow-light: 0 2px 8px rgba(0, 0, 0, 0.04);
+// 必填标记
+@required-color: #e32222;
+// ==================== 新增变量定义 ====================
+
+
+// 字体大小扩展
+
+
+// 文字颜色扩展
+@text-link: #0059FF;
+@text-disabled: #F7FAFF;
+
+// 背景色扩展
+@bg-gray: #f5f5f5;
+
+// 特殊颜色
+@selected-red: #EB3034;
+// @recommend-primary: #EB3034;
+@recommend-blue: #2970FF;
+@recommend-green: #45C71E;
+@recommend-orange: #FFA82E;
+@recommend-green: #4CAF50;
+@recommend-orange: #FFA82E;
+
+@recommend-primary: linear-gradient(235deg, #2970FF 0%, #00ADFF 100%);
+@recommend-secondary: #45C71E;
+@recommend-tertiary: #FFA82E;
+
+// ==================== 战术板专用变量 ====================
+// 主题色扩展
+@primary-red: #ff4747;
+@primary-red-dark: #e32222;
+@primary-orange: #f06c2c;
+@primary-green: #00c853;
+@primary-green-light: #e8f5e9;
+@primary-blue-gradient-start: #2970FF;
+@primary-blue-gradient-end: #00ADFF;
+
+// 文字颜色扩展
+@text-league: #00c853;
+@text-gray: #a8a8a8;
+
+// 背景色扩展
+@bg-gray-dark: #e0e0e0;
+
+// 边框颜色扩展
+@border-normal: #e5e5e5;
+@border-dark: #d4d4d4;
+
+// 图标大小
+@icon-sm: 0.14rem;
+@icon-md: 0.18rem;
+@icon-lg: 0.2rem;
+@icon-xl: 0.22rem;
+
+// 让球标签颜色
+@handicap-positive-bg: #e8f5e9;
+@handicap-positive-text: #00c853;
+@handicap-negative-bg: #ffebee;
+@handicap-negative-text: #ff4747;
+
+// 让球标签 - 0 让球（top）
+@handicap-zero-bg: #F5F5FA;
+@handicap-zero-text: #363636;
+
+// 让球标签 - 非0让球（bot）
+@handicap-nonzero-bg: #D4FFDC;
+@handicap-nonzero-text: #2CAF00;
+
+//让球标签尺寸
+@handicap-tag-width: 0.24rem;
+@handicap-tag-height: 0.24rem;
+
+// 比分类型背景色
+@score-win-bg: #FFE2E2;
+@score-win-text: #EB3034;
+@score-draw-bg: #FFF9DE;
+@score-draw-text: #EB7530;
+@score-lose-bg: #D4FFDC;
+@score-lose-text: #43C11D;
+
+// 让球标签尺寸
+@handicap-tag-width: 0.24rem;
+@handicap-tag-height: 0.24rem;
+@fixed-title-height: 0.44rem;
+
+// ==================== 公共 Mixin 定义 ====================
+/* 实现字体渐变色,清空字体颜色 */
+.text_color_clear {
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+// Flex 布局 Mixin
+.flex(@direction: row, @justify: flex-start, @align: center) {
+  display: flex;
+  flex-direction: @direction;
+  justify-content: @justify;
+  align-items: @align;
+}
+
+// Flex 列布局 Mixin
+.flex-column(@justify: flex-start, @align: center) {
+  .flex(column, @justify, @align);
+}
+
+// Flex 居中 Mixin
+.flex-center() {
+  .flex(row, center, center);
+}
+
+// Flex 两端对齐 Mixin
+.flex-between() {
+  .flex(row, space-between, center);
+}
+
+// Flex 行布局 Mixin
+.flex-row(@justify: flex-start, @align: center) {
+  .flex(row, @justify, @align);
+}
+
+// Flex 行居中 Mixin
+.flex-row-center(@justify: center) {
+  .flex(row, @justify, center);
+}
+
+// Flex 列布局简写 Mixin (与.flex-column类似，但更简洁)
+.flex-col(@justify: flex-start, @align: center) {
+  .flex(column, @justify, @align);
+}
+
+// Flex 尾部对齐 Mixin
+.flex-end(@direction: row) {
+  .flex(@direction, flex-end, center);
+}
+
+
+// 绝对定位 Mixin
+.absolute(@top: auto, @right: auto, @bottom: auto, @left: auto) {
+  position: absolute;
+  top: @top;
+  right: @right;
+  bottom: @bottom;
+  left: @left;
+}
+
+// 固定定位 Mixin
+.fixed(@top: auto, @right: auto, @bottom: auto, @left: auto, @z-index: 1) {
+  position: fixed;
+  top: @top;
+  right: @right;
+  bottom: @bottom;
+  left: @left;
+  z-index: @z-index;
+}
+
+// 文本溢出省略 Mixin
+.text-ellipsis() {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+// 渐变背景 Mixin
+.gradient-bg(@start-color, @end-color, @direction: to bottom) {
+  background: linear-gradient(@direction, @start-color, @end-color);
+}
+
+// 比分类型单元格样式 Mixin
+.score-type-cell(@bg-color, @text-color) {
+  width: 0.34rem;
+  background-color: @bg-color;
+  color: @text-color;
+}
+
+// ==================== 战术板专用 Mixin ====================
+// 投注单元格基础样式 Mixin
+.bet-cell-base() {
+  text-align: center;
+  transition: all 0.2s ease;
+  color: @text-secondary;
+  position: relative;
+  font-size: @font-base;
+}
+
+// 投注项通用样式 Mixin
+.bet-item(@bg-color: #F3F5FB) {
+  .bet-cell-base();
+  background: @bg-color;
+  min-height: 0.6rem;
+  height: 0.6rem;
+  line-height: 0.6rem;
+  border-radius: @radius-xs;
+
+  &.selected {
+    .selected-state();
+  }
+
+  .text {
+    line-height: 1.5;
+  }
+}
+
+// 选中状态 Mixin
+.selected-state() {
+  background-color: @selected-red;
+  color: @bg-white;
+}
+
+// 按钮基础样式 Mixin
+.button-base(@bg-color, @text-color, @border-color: @bg-color) {
+  background-color: @bg-color;
+  color: @text-color;
+  border: 1px solid @border-color;
+  border-radius: @radius-sm;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+// 标签样式 Mixin
+.tag-base(@bg, @color, @size: @font-xs) {
+  background-color: @bg;
+  color: @color;
+  font-size: @size;
+  padding: 2px 4px;
+  border-radius: @radius-sm;
+}

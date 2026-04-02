@@ -1,0 +1,630 @@
+@getwidth: 92%; // 
+
+// 未登录icon
+html,
+body {
+    font-family: PingFang SC, PingFang SC;
+}
+
+@primary-color: #DC3223;
+@primary-color: #1c69ff;
+@secondary-color: #4886ff;
+@danger-color: #f5222d;
+@text-primary: #2d2d2d;
+@text-secondary: #8f8f8f;
+@text-light: #b4b4b4;
+@border-color: #e2bbb3;
+@bg-gray: #f4f4f4;
+@white: #fff;
+
+@font-size-medium: 0.14rem;
+
+
+// .urs9w7.im-client-window{
+//     left: 50% !important;
+//     transform: translateX(-50%) !important;
+//     top: 0 !important;
+//     height: 94vh !important;
+//     border-radius: unset !important;
+//     width: 100% !important;
+//     .main-h5 {
+//         height: unset !important;
+//     }
+// }
+// .urs9w7.im-client-handle.default {
+//     bottom: 200px !important;
+// }
+
+// 没有数据时图片图片显示
+.no-data {
+    text-align: center;
+
+    .no-data-text {
+        font-size: 26px;
+        color: #A0A5B9;
+    }
+}
+
+.no-data-img {
+    display: block;
+    width: 400px;
+    margin: 135px auto 0;
+    height: auto;
+}
+
+//=================客服start=====================================
+.tui-chat-h5 {
+    padding-top: 30px;
+    background: linear-gradient(181deg, #FAE8E8 10%, #FAFAFA 30%, #FAFAFA) !important;
+    // background-image: unset !important;
+    font: 12px / 22px "\5B8B\4F53", Arial, Helvetica, sans-serif !important;
+    background-image: unset !important;
+
+    .toolbar-button-text {
+        font-size: 28px !important;
+        background-color: #F3F3F8;
+        padding: 4px 6px;
+        max-width: unset !important;
+    }
+
+    .scroll-button-text {
+        font-size: 28px !important;
+    }
+
+    .chat-header-content {
+        font-size: 32px !important;
+        padding: 20px 10px;
+    }
+
+    .chat-header-h5 {
+        display: none !important;
+    }
+
+    .chat-header-h5-back {
+        display: none !important;
+    }
+
+    .message-more {
+        font-size: 32px !important;
+        padding-top: 30px !important;
+    }
+
+    .message-bubble-ai-note {
+        font-size: 18px;
+    }
+
+    .message-body-nick-name {
+        font-size: 24px !important;
+        overflow: visible !important;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    // 输入框部分
+    .tui-chat-h5-message-input {
+        font-size: 40px !important;
+        height: 60px !important;
+        line-height: 60px !important;
+
+        img {
+            width: 60px !important;
+            height: 60px !important;
+        }
+    }
+
+    .tui-chat-message-input {
+        height: 100px !important;
+    }
+
+    .message-input-container-h5 {
+        align-items: center !important;
+        height: 80px !important;
+    }
+
+    .message-input-editor-container-h5 {
+        height: 100% !important;
+    }
+
+    .message-input-editor-area {
+        padding-left: 20px;
+        font-size: 30px;
+        background-color: #FAFAFA;
+    }
+
+    .message-timestamp {
+        font-size: 19px !important;
+    }
+
+    .branch-item,
+    .message-bubble-ai-note {
+        font-size: 22px !important;
+    }
+
+    .align-self-bottom span {
+        font-size: 18px !important;
+    }
+
+    .message-input-mute {
+        font-size: 28px !important;
+    }
+
+    .branch-card {
+        .common-icon {
+            width: 70px !important;
+            height: 30px !important;
+        }
+    }
+
+    .emoji {
+        width: 65px !important;
+        height: 65px !important;
+    }
+
+    .toolbar-item-container-h5-icon {
+        width: 60px !important;
+        height: 60px !important;
+
+        .toolbar-item-container-h5-title {
+            font-size: 24px !important;
+        }
+
+        .common-icon {
+            width: 80px !important;
+            height: 80px !important;
+            object-fit: contain;
+        }
+    }
+
+    // 表情包发送按钮
+    .sendButton {
+        padding: 20px 16px !important;
+        font-size: 32px !important;
+    }
+}
+
+// 排队
+.customer-queue {
+    .customer-queue-header {
+        height: 90px !important;
+        line-height: 90px !important;
+        font-size: 28px !important;
+        padding-left: 30px;
+    }
+
+    .customer-queue-info {
+        font-size: 24px !important;
+        line-height: 40px !important;
+
+    }
+
+    .customer-queue-content-title {
+        font-size: 30px !important;
+    }
+
+    .customer-queue-content-number {
+        padding-top: 20px;
+        font-size: 40px !important;
+    }
+
+    .customer-queue-end-button {
+        font-size: 40px !important;
+    }
+
+    .customer-queue-container {
+        padding: 40px 30px !important;
+
+    }
+
+    font-size: 24px !important;
+    color: #969696;
+}
+
+//=================客服end=====================================
+.gradient-overlay {
+    background: url("https://file.okayscore.com/h5_help/user_header.png") no-repeat center center;
+    background-size: 100% 100%;
+    height: 752px;
+}
+
+// 顶部渐变背景色，如果是nav组件，背景色设置为透明色
+.common_new_bg {
+    background: linear-gradient(181deg, #FAE8E8 10%, #FAFAFA 30%, #FAFAFA);
+    position: relative;
+
+    :deep(.van-dialog__confirm, .van-dialog__confirm:active) {
+        color: #DC3223;
+    }
+
+
+}
+
+// bottom弹框，按钮
+.note-actions {
+    justify-content: space-evenly;
+
+    button {
+        flex: unset !important;
+        width: 180px;
+        height: 80px;
+        background: #F5F5F5;
+        border-radius: 20px;
+
+        &:nth-child(2) {
+            background: #DC3223;
+            color: #fff;
+            border-color: #DC3223 !important;
+        }
+    }
+}
+
+// vant primary 按钮
+.van-button--primary {
+    background: #DC3223 !important;
+    color: #fff !important;
+    border-color: #DC3223 !important;
+}
+
+//  底部弹框
+.van-popup--bottom {
+    bottom: 0rem;
+    border-radius: 24px 24px 0 0;
+}
+
+// 提示词
+.notice_note {
+    font-size: 26px;
+    color: #969696;
+}
+
+.list_item {
+    font-size: 30px;
+    color: #363636;
+    text-align: left;
+    width: 692px;
+    height: 120px;
+    line-height: 120px;
+    background: #FFFFFF;
+    border-radius: 30px 30px 30px 30px;
+    box-sizing: border-box;
+    padding: 36px 34px;
+    margin: auto;
+
+    .left {
+        height: 48px;
+    }
+
+}
+
+.icon {
+    width: 48px;
+}
+
+//战术板bottom-action
+.bottom-action {
+    bottom: 118px !important;
+    background: linear-gradient(180deg, #FFEEEE 0%, #FFF 100%);
+    border-radius: 30px 30px 0 0;
+}
+
+.bottom-wrap {
+    p {
+        background: #DC3223;
+        ;
+        font-size: 32px;
+        color: #fff;
+        width: 216px;
+        height: 80px;
+        line-height: 80px;
+        text-align: center;
+        margin-right: 42px;
+        border-radius: 20px;
+    }
+}
+
+// =============战术板
+// 购买记录======start====================
+.home_conent_title {
+    background-color: #FAE8E8;
+
+    .filter-icon {
+        width: 48px !important;
+    }
+}
+
+.buyRecord-plan,
+.history-plan {
+
+    .tab-bar,
+    .choose {
+        width: @getwidth;
+        margin: 0 auto;
+        border-bottom: unset !important;
+    }
+
+    .tab-bar {
+        padding: 28px 24px;
+
+        .tab-button {
+            display: inline-block;
+            font-size: 32px;
+            color: #363636;
+            height: 100px;
+
+            &.active {
+                position: relative;
+
+                &::after {
+                    content: '';
+                    position: absolute;
+                    background: url("https://file.okayscore.com/h5_help/tab_active.svg") no-repeat center center;
+                    background-size: 100% 100%;
+                    left: 0;
+                    bottom: -16px;
+                    width: 32px;
+                    height: 12px;
+                    left: 50%;
+                    transform: translateX(-50%);
+                }
+            }
+        }
+    }
+
+    // select
+    .choose {
+        justify-content: flex-start !important;
+        display: flex;
+        align-items: center;
+        font-size: 26px;
+
+        .filter-item {
+            background-color: #F5F2F2;
+            border-radius: 72px;
+            padding: 10px 20px;
+            margin-right: 20px;
+
+            .van-dropdown-menu__bar {
+                height: unset;
+                background: unset;
+                box-shadow: unset;
+
+                .van-dropdown-menu__title::after {
+                    position: absolute;
+                    top: 40%;
+                    right: -7px;
+                    margin-top: unset;
+                    border: 1px solid;
+                    border-color: transparent transparent #A2A1A1 #A2A1A1;
+                    transform: rotate(-45deg) translateY(-50%);
+                    opacity: 1;
+                    content: "";
+                    width: 12px;
+                    height: 12px;
+                }
+            }
+
+            .van-popup--top {
+                left: 15px;
+                top: 26px;
+                width: 32%;
+                border-radius: 0.15rem;
+                border: 1px solid #EBEBEB;
+            }
+
+            .van-cell__value {
+                display: none;
+            }
+        }
+
+        .filter-item--date {
+            .van-popup--top {
+                width: 32%;
+                border-radius: 0.15rem;
+                border: 1px solid #EBEBEB;
+                right: 300px;
+                left: unset;
+            }
+        }
+    }
+
+    // 记录列表渲染
+    .plan-item-contain {
+        border-radius: 40px;
+        background-color: #fff;
+        width: @getwidth;
+        margin: 20px auto 0;
+        padding: 30px;
+        border: 1px solid #F5F5F5;
+
+
+        .plan-item {
+            margin: 0 auto;
+            position: relative;
+
+            .plan-note {
+                font-size: 24px;
+                color: #969696;
+            }
+
+            .plan-plan-no {
+                font-weight: 500;
+                font-size: 36px;
+                color: #332A4D;
+            }
+        }
+
+
+        .plan-verify {
+            .verify-btns {
+                display: flex;
+                align-items: center;
+                gap: 20px;
+            }
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 2px dotted #F0F0F0;
+            padding-top: 22px;
+
+            .plan-status {
+                background: #DC3223;
+                border-radius: 8px;
+                width: 96px;
+                height: 32px;
+                text-align: center;
+                line-height: 32px;
+                font-size: 20px;
+                color: #FFFFFF;
+                bottom: 22px;
+                left: 274px;
+            }
+        }
+    }
+
+
+}
+
+
+// 购买记录详情、方案详情
+.bet-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: @font-size-medium;
+
+    .bet-table-row {
+        font-size: 0.14rem;
+    }
+
+    .checked {
+        background-color: #f75646;
+
+        .selected-odd {
+            color: @white;
+        }
+    }
+
+    .checked-loss {
+        background-color: #EBEBEB;
+
+        .selected-odd {
+            color: @text-primary;
+        }
+    }
+
+    .checkedRes {
+        background-color: @white;
+
+        .selected-odd {
+            color: #e53131;
+        }
+    }
+}
+
+// ------------购买记录----=====end====================
+
+// 个人中心修改---确认按钮
+.confirm_updata_btn {
+    width: 620px;
+    height: 112px !important;
+    line-height: 112px !important;
+    border-radius: 40px !important;
+    margin: auto !important;
+    font-weight: 500;
+    font-size: 36px !important;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+// 战术板
+.tactical-board-container {
+    .date-content {
+        background-color: #fff;
+    }
+
+    .match-item {
+        width: 700px;
+        display: flex;
+        padding: 0.1rem 0.16rem;
+        border-bottom: 1px solid #eee;
+        gap: 0.1rem;
+        margin: 0 auto 20px;
+        border-radius: 30px;
+
+        background-color: #FAFAFA;
+        align-items: center;
+
+        .odds-row-grid,
+        .single-select-border {
+            border-radius: 20px;
+        }
+
+        .single-select-border,
+        .odds-row-grid {
+            .odds-item {
+                font-size: 24px;
+                color: #787878;
+
+                &:first-child {
+                    border-radius: 20px 0 0 20px;
+                }
+
+                &:nth-child(3) {
+                    border-radius: 0 20px 20px 0;
+                }
+            }
+        }
+
+        //更多玩法
+        .action-section {
+            height: 68px;
+            line-height: 68px;
+            text-align: center;
+            background: #F3F3F8;
+            border-radius: 20px;
+            font-size: 24px;
+            color: #698EFF;
+            margin-top: 12px;
+        }
+    }
+
+    .tab-item {
+        padding: 8px 20px;
+        cursor: pointer;
+        font-size: 32px;
+        color: #787878;
+        border-bottom: 2px solid transparent;
+        transition: all 0.3s;
+    }
+
+    .tab-item.active {
+        font-size: 32px;
+        color: #DC3223;
+        position: relative;
+        height: 80px;
+
+        &::after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            width: 64px;
+            height: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: url("https://file.okayscore.com/h5_help/icon_active.jpg") no-repeat center center;
+            background-size: 100% 100%;
+        }
+
+        border-bottom-color: transparent;
+    }
+}
+
+// 骨架屏动画
+@keyframes skeleton-loading {
+    0% {
+        background-position: 200% 0;
+    }
+
+    100% {
+        background-position: -200% 0;
+    }
+}

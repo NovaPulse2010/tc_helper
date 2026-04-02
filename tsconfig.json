@@ -1,0 +1,10 @@
+{
+  // https://nuxt.com/docs/guide/concepts/typescript
+  "extends": ["./.nuxt/tsconfig.json"],
+  "exclude": [
+    "src/ai-desk-customer-vue/**/*"
+  ],
+  "compilerOptions": {
+     "verbatimModuleSyntax": false,
+  }
+}
